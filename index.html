@@ -9,7 +9,7 @@ Select TWO Additional Features to Add
 [ no ] Feature 2 - Flip Card
 [ no ] Feature 3 - Animation
 [ no ] Feature 4 - Linear Gradient
-[ no ] Feature 5 - Use <details> and <summary>
+[ YES ] Feature 5 - Use <details> and <summary>
 -->
 
 
@@ -21,11 +21,66 @@ Select TWO Additional Features to Add
   <meta charset="utf-8">
   <style>
 
+    .pokémon {
+      background-color:transparent;
+      perspective:1000px;
+    }
+
+    .flip-inner {
+      position: relative;
+      transition: transform 0.6s;
+      transform-style: preserve-3d;
+      box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2);
+    }
+
+    .pokémon:hover .flip-innerr {
+    transform: rotateY(180deg);
+    }
+
+    .flip-front, .flip-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+  }
+
+    .flip-front {
+      
+    }
+
+    .flip-back {
+
+    }
+
   </style>
 </head>
 <body>
 
- 
+ <h1>Extremely Random TCG Event!</h1>
+
+ <details>
+    <summary>Time and Place!</summary>
+    <p>This event will take place on the 32nd of Decembuary at 10am Eastern Standard Time. The location is Plutarch Heavensbee's old area of residence, which I don't particularly know where but its somewhere!!! </p>
+ </details>
+
+<h3>Cards available!</h3>
+
+<div class="pokémon">
+  <div class="flip-inner">
+    <div class="flip-front">
+      <img src="https://tcgplayer-cdn.tcgplayer.com/product/264221_in_1000x1000.jpg";
+      alt="Mimikyu";
+      width="200";
+      >
+    <div class="flip-back">
+      <img src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/4f7705ec-8c49-4eed-a56e-c21f3985254c/dah43cy-a8e121cb-934a-40f6-97c7-fa2d77130dd5.png/v1/fill/w_759,h_1053/pokemon_card_backside_in_high_resolution_by_atomicmonkeytcg_dah43cy-pre.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MTQyMCIsInBhdGgiOiIvZi80Zjc3MDVlYy04YzQ5LTRlZWQtYTU2ZS1jMjFmMzk4NTI1NGMvZGFoNDNjeS1hOGUxMjFjYi05MzRhLTQwZjYtOTdjNy1mYTJkNzcxMzBkZDUucG5nIiwid2lkdGgiOiI8PTEwMjQifV1dLCJhdWQiOlsidXJuOnNlcnZpY2U6aW1hZ2Uub3BlcmF0aW9ucyJdfQ.364HskpTM11MwvEzmMXHqIkEbcA318yjhAaLQ9LsH0E"
+      width="200";
+      >
+    </div>
+    </div>
+  </div>
+</div>
 
 </body>
 </html>
